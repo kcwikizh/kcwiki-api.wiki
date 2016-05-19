@@ -52,3 +52,43 @@
 + lang: 语言，目前暂时仅支持日语，值为`jp`
 
 返回格式与简体中文的返回格式相同
+
+## Detail
+
+	http://api.kcwiki.moe/subtitles/detail
+
+返回字母数据的详细信息，包括语音文件url、情景名称等
+
+返回格式：
+
+	{
+		1: [                                                                  // 舰娘ID
+				{
+					'voiceId': 1,                                 // 语音ID
+					'scene': '入手/登入时',                        // 情景
+					'zh': '我是睦月！一鼓作气向前冲吧！',            // 中文字幕
+					'jp': '睦月です。はりきって、まいりましょー！',   // 日文字幕
+					'url': 'http://upload.kcwiki.moe/commons/x'   //  语音文件资源url
+				},
+				...
+		],
+		...
+	}
+
+也有根据ShipID检索数据的接口：
+
+	http://api.kcwiki.moe/subtitle/detail/{id}
+
+返回格式：
+
+	[
+		{
+			'voiceId': 1,                                  // 语音ID
+			'scene': '入手/登入时',                         // 情景
+			'zh': '我是睦月！一鼓作气向前冲吧！',             // 中文字幕
+			'jp': '睦月です。はりきって、まいりましょー！',    // 日文字幕
+			'url': 'http://upload.kcwiki.moe/commons/x'    //  语音文件资源url
+		},
+		...
+	]
+
