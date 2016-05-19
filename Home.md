@@ -2,6 +2,8 @@
 
 舰娘百科API文档
 
+如果需要新的接口或者发现返回数据有误，请邮件联系我或在 issues 里提出
+
 ## Category
 
 + [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕API
