@@ -107,6 +107,10 @@
 
 舰娘类型数据接口
 
+	http://api.kcwiki.moe/ships/type
+
+返回格式：
+
 	[
 		{
 			'id': 1,									// 类型ID
@@ -118,4 +122,20 @@
 		},
 		...
 	]
+
+## Detail
+
+基本基于`api_mst_ship`的数据接口，返回舰娘的详细信息。
+
+	http://api.kcwiki.moe/ships/detail
+
+返回格式：
+
+	// TODO
+
+同时支持多种方式查询舰娘数据：
+
+	http://api.kcwiki.moe/ship/detail/{id}
+	http://api.kcwiki.moe/ship/detail/sortno/{id}
+	http://api.kcwiki.moe/ship/detail/{name}
 
