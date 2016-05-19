@@ -1,5 +1,13 @@
 # Subtitle API
 
++ [Common](#common) 常用接口
++ [Version](#version) 返回字幕数据版本
++ [ShipId](#shipid) 根据舰娘ID查询
++ [Diff](#diff) 返回版本间差分值
++ [Detail](#detail) 返回详细字幕数据
+
+## Common
+
 	http://api.kcwiki.moe/subtitles
 
 数据默认是简体中文，返回格式：  
