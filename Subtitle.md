@@ -1,6 +1,6 @@
 # Subtitle API
 
-+ [Common](#common) 常用接口
++ [Common](#common) 基本接口
 + [Version](#version) 返回字幕数据版本
 + [ShipId](#shipid) 根据舰娘ID查询
 + [Diff](#diff) 返回版本间差分值
