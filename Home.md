@@ -1,4 +1,4 @@
-# API Doc
+# Kcwiki API Doc
 
 舰娘百科API文档
 
@@ -6,7 +6,7 @@
 
 + [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕API
 + [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推API
-+ [Start2] `api_start2.json`源数据API
++ [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据API
 + [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关API
 
 ## Error Response
