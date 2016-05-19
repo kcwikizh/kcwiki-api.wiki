@@ -2,7 +2,7 @@
 
 舰娘百科API文档
 
-# Error Response
+## Error Response
 
 API调用出现错误时的返回格式：
 
