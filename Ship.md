@@ -2,9 +2,14 @@
 
 + [Common](#common) 基本接口
 + [Query](#query) 特定舰娘查询
-
++ [Filename](#filename) 舰娘文件名
++ [Stats](#stats) 舰娘属性信息
++ [Type](#type) 舰娘类型信息
++ [Detail](#detail) 舰娘详细信息
 
 ## Common
+
+返回所有舰娘的基本信息（含深海）
 
 	http://api.kcwiki.moe/ships
 
@@ -29,7 +34,88 @@
 
 ## Query
 
+利用舰娘 Ship ID 查询：
+
 	http://api.kcwiki.moe/ship/{id}
-	http://api.kcwiki.moe/ship/{sortno}
+
+利用舰娘名称（中文、日文皆可）查询：
+
 	http://api.kcwiki.moe/ship/{name}
+
+利用舰娘 Sort No 查询：
+
+	http://api.kcwiki.moe/ship/sortno/{id}
+
+## Filename
+
+为了一些特定需求，将`filename`分离出来作为接口，以查询与舰娘绑定的文件名：
+
+	http://api.kcwiki.moe/ships/filename
+
+返回格式为：
+
+	[
+		{
+			'id': 1,									// 舰娘 ID
+			'filename': 'snohitatusbk',					// 舰娘文件名
+			'file_version': [13, ...]					// 舰娘文件名版本号
+		},
+		...
+	]
+
+支持根据舰娘ID查询：
+
+	http://api.kcwiki.moe/ship/filename/{id}
+
+## Stats
+
+舰娘属性值接口
+
+	http://api.kcwiki.moe/ships/stats
+
+返回格式：
+
+	[
+		{
+			'id': 1,									// 舰娘ID
+			'taik': [0, 1],								// 耐久，[0]=初始值，[1]=最大值，下同
+			'souk': [0, 1],								// 装甲
+			'houg': [0, 1],								// 火力
+			'raig': [0, 1],								// 雷装
+			'tyku': [0, 1],								// 对空
+			'luck': [0, 1],								// 运
+			'soku': 1,									// 速度 0=陆上基地, 5=低速, 10=高速
+			'leng': 0,									// 射程 0=无, 1=短, 2=中, 3=长, 4=超长
+			'slot_num': 2,								// Slot 数量
+			'max_eq': [0,0,0,0,0],						// 舰载机搭载数
+			'build_time': 15,							// 建造时间，单位为分钟
+			'broken': [1,1,1,1],						// 解体资材（油弹钢铝）
+			'pow_up': [1,1,1,1],						// 近代化改修强化值
+			'after_fuel': 100,							// 改装钢材（？）
+			'after_bull': 100,							// 改装弹药
+			'fuel_max': 15,								// 消耗燃料
+			'bull_max': 15								// 消耗弹药				
+		},
+		...
+	]
+
+同样支持根据舰娘ID查询：
+
+	http://api.kcwiki.moe/ship/stats/{id}
+
+## Type
+
+舰娘类型数据接口
+
+	[
+		{
+			'id': 1,									// 类型ID
+			'sortno': 1,								// 类型图鉴ID（？）
+			'name': 'xxx',								// 类型名
+			'chinese_name': 'xxx',						// 类型名（中文）
+			'scnt': 2,									// 入渠时间系数
+			'kcnt': 3,									// 建造时影绘编号
+		},
+		...
+	]
 
