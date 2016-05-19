@@ -1,6 +1,6 @@
 # Other API
 
-## Servers API
+## Servers
 
 	http://api.kcwiki.moe/servers
 
@@ -11,7 +11,7 @@
 		...
 	]
 
-## Report API
+## Report
 
 Kcwiki的poi报告插件的上传数据API，[详情见](https://github.com/kcwikizh/kcwiki-report)
 
