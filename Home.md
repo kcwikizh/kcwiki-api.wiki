@@ -7,6 +7,7 @@
 ## Category
 
 + [Ship](https://github.com/kcwikizh/kcwiki-api/wiki/Ship) 舰娘API
++ [Slotitem](https://github.com/kcwikizh/kcwiki-api/wiki/Slotitem) 装备API
 + [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕API
 + [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推API
 + [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据API
