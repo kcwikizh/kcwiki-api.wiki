@@ -6,6 +6,7 @@
 + [Stats](#stats) 舰娘属性信息
 + [Type](#type) 舰娘类型信息
 + [Detail](#detail) 舰娘详细信息
++ [Graph](#graph) 舰娘图鉴图片信息
 
 ## Common
 
@@ -163,3 +164,32 @@
 	http://api.kcwiki.moe/ship/detail/sortno/{id}
 	http://api.kcwiki.moe/ship/detail/{name}
 
+## Graph
+
+舰娘图鉴图片接口（基于`api_mst_shipgraph`)
+
+	http://api.kcwiki.moe/ships/graph
+
+返回格式：
+
+	{
+		"id": 1,					// 舰娘 Ship ID
+		"boko_n": 1,				// 母港显示（无伤）
+		"boko_d": 1,				// 母港显示（中破）
+		"kaisyu_n": 1,				// 近代化改修（无伤）
+		"kaisyu_d": 1,				// 近代化改修（中破）
+		"map_n": 1,					// 出击中（无伤）
+		"map_d": 1,					// 出击中（中破）
+		"ensyuf_n": 1,				// 演习（我军侧，无伤）
+		"ensyuf_d": 1,				// 演习（我军侧，中破）
+		"ensyue_n": 1,				// 演习（敌军侧，无伤）
+		"ensyue_d": 1,				// 演习（敌军侧，中破）
+		"battle_n": 1,				// 战斗（无伤）
+		"battle_d": 1,				// 战斗（中破）
+		"weda": 1,					// 结婚（仮）左上？
+		"wedb": 1,					// 结婚（仮）右下？
+	}
+
+同时支持基于舰娘 ID 来查询数据
+
+	http://api.kcwiki.moe/ship/graph/{id}
