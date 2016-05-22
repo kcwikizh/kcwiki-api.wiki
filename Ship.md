@@ -131,7 +131,31 @@
 
 返回格式：
 
-	// TODO
+	{
+		"id": 1,								// 舰娘 Ship ID
+		"sort_no": 1,							// 舰娘图鉴ID（Sort No）
+		"name": "xxx",							// 舰娘名（日文）
+		"chinese_name": "xxx",					// 舰娘名（中文）
+		"yomi": "xxx",							// 舰娘名读音
+		"stype": 2,								// 舰娘类型编号
+		"stype_name": "xxx",					// 舰娘类型名（日文）
+		"stype_name_chinese": "xxx",			// 舰娘类型名（中文）
+		"ctype": 2,
+		"cnum": 1,
+		"backs": 3,								// 稀有度（卡背编号?）
+		"after_lv": 20,							// 改造等级
+		"after_ship_id": "254",					// 改造后 Ship ID
+		"get_mes": "xxx",						// 入手时台词
+		"voice_f": 0,							// 语音标记位（位标记）: 1=放置语音, 2=时报, 4=特殊放置语音
+		"filename": "xxx",						// 舰娘文件名
+		"file_version": ['1','1','1'],			// 舰娘文件名版本号
+		"book_table_id": [1, 1],				// 图鉴ID
+		"book_sinfo": "xxx",					// 图鉴介绍
+		"stats": { ... },						// 舰娘属性，参考 'ship/stats' 接口
+		"graph": { ... },						// 舰娘图鉴属性，参考 'ship/graph' 接口
+		"wiki_id": "001",						// 舰娘百科的 Wiki ID
+		"swf": "xxx"
+	}
 
 同时支持多种方式查询舰娘数据：
 
