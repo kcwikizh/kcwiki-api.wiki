@@ -140,8 +140,8 @@
 		"stype": 2,								// 舰娘类型编号
 		"stype_name": "xxx",					// 舰娘类型名（日文）
 		"stype_name_chinese": "xxx",			// 舰娘类型名（中文）
-		"ctype": 2,
-		"cnum": 1,
+		"ctype": 2,								// 舰型
+		"cnum": 1,								// 舰番
 		"backs": 3,								// 稀有度（卡背编号?）
 		"after_lv": 20,							// 改造等级
 		"after_ship_id": "254",					// 改造后 Ship ID
