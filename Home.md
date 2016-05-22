@@ -10,6 +10,7 @@
 + [Slotitem](https://github.com/kcwikizh/kcwiki-api/wiki/Slotitem) 装备API
 + [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕API
 + [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推API
++ [Init Equip](https://github.com/kcwikizh/kcwiki-api/wiki/Init-Equip) 初始装备信息API
 + [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据API
 + [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关API(Server, Report, Maintenance Mode)
 
