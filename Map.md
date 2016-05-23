@@ -10,16 +10,16 @@
 
 	http://api.kcwiki.moe/map/{mapId}
 
-+ `mapId` - 海域Id（参考`api_mst_mapinfo.api_id`）
++ `mapId` - 海域Id（参考 `api_mst_mapinfo.api_id` ）
 
 或者可以通过海域编号+地图编号来查询：
 
 	http://api.kcwiki.moe/map/{areaId}/{mapNo}
 
 + `areaId` - 海域分类ID
-+ `mapNo` - 海域分类内海域编号（对应`api_mst_mapinfo.api_no`)
++ `mapNo` - 海域分类内海域编号（对应 `api_mst_mapinfo.api_no` )
 
-例如要查 "1-1 鎮守府正面海域" 只要调用`map/1/1`即可
+例如要查 "1-1 鎮守府正面海域" 只要调用 `map/1/1` 即可
 
 返回格式：
 
