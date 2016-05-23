@@ -26,6 +26,25 @@
 		...
 	]
 
+### Furniture Graph
+
+家具图鉴数据：
+
+	http://api.kcwiki.moe/furniture/graphs
+
+返回格式：
+
+	[
+		{
+			"id": 1,								// 家具 ID
+			"type": 1,								// 分类，0=床, 1=壁紙, 2=窓, 3=壁掛け, 4=家具, 5=机
+			"no": 0,								// 分类内部使用编号，从0开始
+			"filename": "xxx",						// 文件名称
+			"version": "1",							// 版本号
+		},
+		...
+	]
+
 ## Useitem
 
 返回start2中的道具物品信息：
