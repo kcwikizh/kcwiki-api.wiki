@@ -88,3 +88,21 @@
 		},
 		...
 	]
+
+### Shop
+
+除了商品信息外，API也提供购买界面的展示情况：
+
+	http://api.kcwiki.moe/shop
+
+返回格式：
+
+	[
+		0: [		// 对应 'api_cabinet_1'
+			1,		// 商品（ PayItem ）的ID
+			...
+		],
+		1: [		// 对应 'api_cabinet_2'
+			...
+		]
+	]
