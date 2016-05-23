@@ -15,7 +15,8 @@
 + [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推
 + [Init Equip](https://github.com/kcwikizh/kcwiki-api/wiki/Init-Equip) 初始装备信息
 + [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据
-+ [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Mission) 远征
++ [Mission](https://github.com/kcwikizh/kcwiki-api/wiki/Mission) 远征
++ [Bgm](https://github.com/kcwikizh/kcwiki-api/wiki/Bgm) 背景音乐
 + [Furniture/Useitem/Payitem](https://github.com/kcwikizh/kcwiki-api/wiki/Furniture-Useitem-Payitem) 家具、道具、商品
 + [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关(Server, Report, Maintenance Mode)
 
