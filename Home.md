@@ -8,15 +8,15 @@
 
 ## Category
 
-+ [Ship](https://github.com/kcwikizh/kcwiki-api/wiki/Ship) 舰娘API
-+ [Slotitem](https://github.com/kcwikizh/kcwiki-api/wiki/Slotitem) 装备API
-+ [Map](https://github.com/kcwikizh/kcwiki-api/wiki/Map) 地图API
-+ [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕API
-+ [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推API
-+ [Init Equip](https://github.com/kcwikizh/kcwiki-api/wiki/Init-Equip) 初始装备信息API
-+ [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据API
-+ [Furniture/Useitem/Payitem](https://github.com/kcwikizh/kcwiki-api/wiki/Furniture-Useitem-Payitem) 家具、道具、商品API
-+ [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关API(Server, Report, Maintenance Mode)
++ [Ship](https://github.com/kcwikizh/kcwiki-api/wiki/Ship) 舰娘
++ [Slotitem](https://github.com/kcwikizh/kcwiki-api/wiki/Slotitem) 装备
++ [Map](https://github.com/kcwikizh/kcwiki-api/wiki/Map) 地图
++ [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕
++ [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推
++ [Init Equip](https://github.com/kcwikizh/kcwiki-api/wiki/Init-Equip) 初始装备信息
++ [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据
++ [Furniture/Useitem/Payitem](https://github.com/kcwikizh/kcwiki-api/wiki/Furniture-Useitem-Payitem) 家具、道具、商品
++ [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关(Server, Report, Maintenance Mode)
 
 ## Error Response
 
