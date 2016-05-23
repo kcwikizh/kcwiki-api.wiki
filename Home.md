@@ -8,6 +8,7 @@
 
 + [Ship](https://github.com/kcwikizh/kcwiki-api/wiki/Ship) 舰娘API
 + [Slotitem](https://github.com/kcwikizh/kcwiki-api/wiki/Slotitem) 装备API
++ [Map](https://github.com/kcwikizh/kcwiki-api/wiki/Map) 地图API
 + [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕API
 + [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推API
 + [Init Equip](https://github.com/kcwikizh/kcwiki-api/wiki/Init-Equip) 初始装备信息API
