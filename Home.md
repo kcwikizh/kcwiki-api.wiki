@@ -4,6 +4,8 @@
 
 如果需要新的接口或者发现返回数据有误，请邮件联系开发者或在 issues 里提出
 
+若需要调用 [http://api.kcwiki.moe](http://api.kcwiki.moe) 的 API ，请事先联系舰娘百科负责人，以免造成可能的屏蔽。
+
 ## Category
 
 + [Ship](https://github.com/kcwikizh/kcwiki-api/wiki/Ship) 舰娘API
