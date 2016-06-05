@@ -25,3 +25,24 @@
 
 返回格式与之前相同
 
+## Avatar Url
+
+返回官推头像图片 URL
+
+	http://api.kcwiki.moe/avatar/latest
+
+返回格式：
+
+	{
+		'latest': 'xxx'			// 最新的图片URL
+	}
+
+返回官推头像归档列表（即本服务器抓取的所有头像存档）
+
+	http://api.kcwiki.moe/avatars
+返回格式：
+
+	{
+		'base': 'xxx',			// URL 根目录（例如：`http://static.kcwiki.moe/Avatar/`）
+		'archives': [...]		// 归档的图片文件名
+	}
