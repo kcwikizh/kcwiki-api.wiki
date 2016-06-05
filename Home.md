@@ -12,7 +12,7 @@
 + [Slotitem](https://github.com/kcwikizh/kcwiki-api/wiki/Slotitem) 装备
 + [Map](https://github.com/kcwikizh/kcwiki-api/wiki/Map) 地图
 + [Subtitle](https://github.com/kcwikizh/kcwiki-api/wiki/Subtitle) 语音字幕
-+ [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推
++ [Twitter](https://github.com/kcwikizh/kcwiki-api/wiki/Twitter) 官推（文字数据以及头像 Url ）
 + [Init Equip](https://github.com/kcwikizh/kcwiki-api/wiki/Init-Equip) 初始装备信息
 + [Start2](https://github.com/kcwikizh/kcwiki-api/wiki/Start2-Data) `api_start2.json`源数据
 + [Mission](https://github.com/kcwikizh/kcwiki-api/wiki/Mission) 远征
