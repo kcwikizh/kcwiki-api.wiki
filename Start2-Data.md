@@ -1,6 +1,6 @@
 # Start2 API
 
-返回`api_start2.json`的原始数据
+返回`api_start2.json`的最新原始数据
 
 	http://api.kcwiki.moe/start2
 
@@ -16,7 +16,7 @@
 
 ## Version
 
-可以根据版本号（其实就是上传该start2数据更新的日期）来获得不同时间的start2数据
+可以根据版本号（其实就是上传该start2数据更新的日期）来获得不同时间的start2数据，例如`http://api.kcwiki.moe/start2/20160623`
 
 	http://api.kcwiki.moe/start2/{version}
 
