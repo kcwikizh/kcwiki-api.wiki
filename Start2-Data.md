@@ -18,7 +18,7 @@
 
 可以根据版本号（其实就是上传该start2数据更新的日期）来获得不同时间的start2数据
 
-	http://api.kcwiki.moe/start2/archives
+	http://api.kcwiki.moe/start2/{version}
 
 返回格式就是对应版本的 start2 原始数据
 
