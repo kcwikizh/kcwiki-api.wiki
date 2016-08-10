@@ -19,7 +19,7 @@
 		...
 	]
 
-注：当前接口将图片元素提取出来作为`img`，而如果想要原生html，请调用接口：`/tweet/html/{count}`
+> 注：当前接口将图片元素提取出来作为`img`，而如果想要原生html，请调用接口：`/tweet/html/{count}`
 
 ## Plain Text
 
