@@ -18,7 +18,7 @@
 + [Mission](https://github.com/kcwikizh/kcwiki-api/wiki/Mission) 远征
 + [Bgm](https://github.com/kcwikizh/kcwiki-api/wiki/Bgm) 背景音乐
 + [Furniture/Useitem/Payitem](https://github.com/kcwikizh/kcwiki-api/wiki/Furniture-Useitem-Payitem) 家具、道具、商品
-+ [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关(Server, Report, Maintenance Mode)
++ [Other](https://github.com/kcwikizh/kcwiki-api/wiki/Other) 其他相关(Server, Report, Maintenance Mode, 服务器维护&抢号时间)
 
 ## Error Response
 
