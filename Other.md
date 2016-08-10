@@ -23,3 +23,17 @@ Kcwiki的poi报告插件的上传数据API，[详情见](https://github.com/kcwi
 	http://api.kcwiki.moe/maintenance/off/{password}
 
 + `password`：对应.env配置文件中的`ADMIN_PASSWORD`
+
+## Optime
+
+返回抢号时间与服务器维护时间，由编辑在 [http://optime.kcwiki.moe](http://optime.kcwiki.moe) 维护。
+
+	http://api.kcwiki.moe/optime/server
+	http://api.kcwiki.moe/optime/account
+
+返回格式：
+
+	{
+		"time": "xxxx",			// 开始维护（or 抢号）时间
+		"comment": "xxx",		// 备注说明
+	}
