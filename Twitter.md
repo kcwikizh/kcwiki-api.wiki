@@ -45,11 +45,12 @@
 为友好支持移动端 App 对推文进行下拉读取，接口 `tweet/{count}`、`tweet/plain/{count}`、`tweet/html/{count}` 可支持 `until` 参数，用于获取后续推文。
 
 形如：
+
 	http://api.kcwiki.moe/tweet/{count}?until={until}
 	http://api.kcwiki.moe/tweet/html/{count}?until={until}
 	http://api.kcwiki.moe/tweet/plain/{count}?until={until}
 
-请求将返回**截至 ID `until` 最大的 `count` 个推文**，响应内容格式同上。
+请求将返回**截至 ID `until` 最大的 `count` 个推文**，内容返回格式同上。
 
 ## Avatar Url
 
