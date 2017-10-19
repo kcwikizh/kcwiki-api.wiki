@@ -73,3 +73,16 @@
 		'base': 'xxx',			// URL 根目录（例如：`http://static.kcwiki.moe/Avatar/`）
 		'archives': [...]		// 归档的图片文件名
 	}
+
+## Info
+
+返回舰娘 Twitter 的名称、历史头像等有关信息。
+
+	http://api.kcwiki.moe/tweet/info
+
+返回格式：
+
+	{
+		'name': 'xxx',			// 官方舰娘推特名称，如【「艦これ」開発/運営】
+		'avatars': [...]		// 归档头像 URL
+	}
