@@ -24,7 +24,7 @@ Kcwiki的poi报告插件的上传数据API，[详情见](https://github.com/kcwi
 
 + `password`：对应.env配置文件中的`ADMIN_PASSWORD`
 
-## Optime
+## Optime (Deprecated)
 
 返回抢号时间与服务器维护时间，由编辑在 [http://optime.kcwiki.org](http://optime.kcwiki.org) 维护。
 
